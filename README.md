@@ -15,7 +15,9 @@
 
 
 **Git** is an open-source version control system used for managing and tracking changes in code. **Git** is downloaded and installed on your computer, therefore it is used offline.
+
                        ***while***
+
 **GitHub** is a code hosting website that stores Git projects and allows collaboration. **Github** works as an online software.
 
 
